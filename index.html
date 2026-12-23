@@ -2,8 +2,8 @@
 <html lang="ja"><head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>田代諭拡 | CTO・AIアーキテクト</title>
-<meta name="description" content="田代諭拡の技術ポートフォリオ。企業向けRAGの設計、検索品質の評価、記事制作とWordPress入稿の事例を紹介します。">
+<title>田代諭拡 | 外部CTO・AI導入支援</title>
+<meta name="description" content="PYXISのCTO・田代諭拡。AIに任せる業務の選定から、投資判断のための試作、品質評価、運用設計まで。開発事例と社外での活動を紹介します。">
 <style>
 :root{color-scheme:dark;--bg:#091114;--ink:#f0f4ef;--sub:#b0c1c4;--line:#293c41;--a:#80ebce}
 *{box-sizing:border-box}
@@ -47,39 +47,49 @@ section{padding:36px 0 48px}.bar{margin-bottom:22px}summary{grid-template-column
 .desc{font-size:14px}.body{margin:0 0 30px;font-size:15px}.flow{gap:4px;font-size:12px}.flow span{padding:10px 2px}
 .bio{display:block}.bio h2{margin-bottom:20px}.mono,small{font-size:11px}}
 @media print{body{background:white;--ink:black;--sub:#333;--a:#155;--line:#aaa}canvas,nav,.cta,summary svg,summary:after{display:none}summary,.bio{display:block}.body{margin:0}.hero,section{padding:16px 0}.flow span{background:none}details::details-content{display:block;content-visibility:visible}details{break-inside:avoid}}
+
+.hero{padding:60px 0}.hero h1{font-size:clamp(42px,4vw,60px);margin:13px 0 20px}
+.hero h2{font-size:clamp(26px,2.85vw,37px);line-height:1.52;letter-spacing:.015em}
+.hero p{font-size:16px;margin-top:16px;color:var(--sub)}canvas{width:56%}
+.proof{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+article{background:#0e1c20;border:1px solid var(--line);border-radius:9px;padding:28px;display:flex;flex-direction:column;align-items:start}
+article h3,.bio h3{font-size:21px;margin:12px 0;line-height:1.55}
+article p{color:var(--sub)}article strong{color:var(--ink);font-size:21px}
+article .note{font-size:13px;padding:14px 0 22px}
+article a{margin-top:auto;font-size:14px;color:var(--a)}article a:hover{text-decoration:underline}
+.bio h3{margin-top:30px}
+@media(max-width:970px){.hero p{max-width:55%}.hero p br{display:none}canvas{width:51%}.proof{gap:14px}article{padding:20px}}
+@media(max-width:760px){.proof{grid-template-columns:1fr}.hero p{max-width:100%;font-size:15px}.hero{padding:42px 0 175px}canvas{width:110%;height:196px;top:auto;bottom:0;opacity:1}.hero h2{font-size:clamp(20px,6.6vw,30px)}.hero h1{font-size:42px}nav{gap:12px;font-size:12px}.brand{font-size:13px;gap:5px}article h3{font-size:19px}.status{font-size:13px}.mono{letter-spacing:.03em}}
+@media(max-width:370px){.brand svg{display:none}.status{font-size:12px}.bar span{display:none}}
+@media print{.hero{padding:18px 0}article{background:white;break-inside:avoid}}
 </style></head><body>
 <div class="wrap" id="top">
 <header><a class="brand" href="#top"><svg viewBox="0 0 40 32" fill="none" stroke="#80ebce" stroke-width="4"><path d="M2 4l10 14L22 4M12 18v12M27 4h13M33 4v26"/></svg>Yukou Tashiro</a>
-<nav><a href="#cases">事例</a><a href="#about">経歴</a><a href="https://github.com/YukouTashiro">GitHub ↗</a></nav></header>
+<nav><a href="#cases">事例</a><a href="#evidence">社外実績</a><a href="#about">経歴</a><a href="https://github.com/YukouTashiro">GitHub ↗</a></nav></header>
 <main>
 <div class="hero">
 <canvas aria-hidden="true"></canvas>
-<small>CTO &nbsp; / &nbsp; AI ARCHITECT</small>
+<small>PYXIS CTO　 /　 外部CTO・技術顧問</small>
 <h1>田代諭拡</h1>
-<p>企業の知識を、AIが使える形に。<br>検索の設計から、品質評価、編集・入稿まで。</p>
+<h2>AIに任せる仕事と、<br>人が判断する仕事を分ける。</h2>
+<p>どこに開発費をかけるか。何を確かめたら導入に進めるか。<br>経営者と判断基準を決め、試作と検証まで担当します。</p>
 <div class="status">業務委託のご相談可　週1〜2日・フルリモート</div>
-<a class="cta" href="#cases">ケーススタディを見る <span>↓</span></a>
+<a class="cta" href="#cases">開発事例を見る <span>↓</span></a>
 </div>
-<section id="cases"><small>SELECTED WORK</small><div class="bar"><h2>ケーススタディ</h2><span class="mono">01 — 04</span></div>
-<div id="work">
-<details id="retrieval"><summary><svg viewBox="0 0 170 100" aria-hidden="true" fill="none" stroke="#80ebce" stroke-width="1"><ellipse cx="57" cy="50" rx="29" ry="35"/><ellipse cx="64" cy="50" rx="29" ry="35"/><ellipse cx="71" cy="50" rx="29" ry="35"/><ellipse cx="78" cy="50" rx="29" ry="35"/><ellipse cx="85" cy="50" rx="29" ry="35"/><ellipse cx="92" cy="50" rx="29" ry="35"/><ellipse cx="99" cy="50" rx="29" ry="35"/><ellipse cx="106" cy="50" rx="29" ry="35"/><ellipse cx="113" cy="50" rx="29" ry="35"/></svg><span><span class="mono">01 / RAG DESIGN</span><strong>企業の資料を、用途に応じて検索する</strong><span class="desc">社内の質問に使える資料と、公開記事に引用できる資料をどう分けるか。</span></span></summary>
-<div class="body"><div class="flow"><span>利用範囲の判定</span>→<span>2種類の検索</span>→<span>順位の統合</span></div>
-<h3>課題</h3><p>社内資料には、記事の背景を理解するために読めても、そのまま社外に出せない情報があります。検索結果を生成AIに渡した後で、引用の可否を判断するのでは遅すぎます。</p><h3>設計で重視したこと</h3><p>検索を始める時点で、企業と利用目的に応じて参照できる資料を絞る方針を採りました。製品名のように表記が重要な語はキーワード検索で、言い換えを含む質問はベクトル検索で拾います。両者の順位を統合し、生成工程に渡します。</p><h3>到達点</h3><p>記事生成と社内Q&Aで異なる検索条件を仕様化しました。用途ごとの検索精度は、次の事例の評価基盤で切り分けて検証できるようにしました。</p><br><small>PostgreSQL · pgvector · RRF</small></div></details>
-<details id="evaluation"><summary><svg viewBox="0 0 170 100" aria-hidden="true" fill="none" stroke="#b2afff" stroke-width="3"><path d="M25 80v-12"/><path d="M33 80v-19"/><path d="M41 80v-9"/><path d="M49 80v-30"/><path d="M57 80v-25"/><path d="M65 80v-44"/><path d="M73 80v-39"/><path d="M81 80v-31"/><path d="M89 80v-49"/><path d="M97 80v-63"/><path d="M105 80v-45"/><path d="M113 80v-38"/><path d="M121 80v-49"/><path d="M129 80v-53"/><path d="M137 80v-69"/><path d="M145 80v-55"/></svg><span><span class="mono">02 / EVALUATION</span><strong>生成AIの誤答を、検索の段階から検証する</strong><span class="desc">必要な資料が見つからないのか、見つかっても順位が低いのかを切り分ける。</span></span></summary>
-<div class="body"><div class="flow"><span>正解資料を指定</span>→<span>検索を実行</span>→<span>指標別に比較</span></div>
-<h3>課題</h3><p>生成された文章だけを読んでも、根拠となる資料を取得できなかったのか、取得した資料をうまく使えなかったのかは判断できません。</p><h3>設計で重視したこと</h3><p>質問ごとに正解の資料と関連度を定め、検索だけを再実行する仕組みを設計しました。例えば、正解が1件で、その順位が1位から5位に落ちても、Recall@5 はどちらも1です。逆順位は1から0.2に下がるので、順位の悪化を検出できます。</p><h3>到達点</h3><p>実データベースとテスト用の検索器を切り替えられる評価基盤を実装。検索漏れ、順位、応答時間、コストを分けて比較できます。上記の数値は指標の説明用です。</p><br><small>Python · Recall@k · nDCG · MRR · p95</small></div></details>
-<details id="publishing"><summary><svg viewBox="0 0 170 100" aria-hidden="true" fill="none" stroke="#edbb86" stroke-width="1"><rect x="22" y="16" width="126" height="68"/><rect x="32" y="22" width="106" height="62"/><rect x="44" y="28" width="82" height="56"/><rect x="56" y="34" width="58" height="50"/><rect x="69" y="40" width="32" height="44"/></svg><span><span class="mono">03 / PUBLISHING QA</span><strong>WordPress入稿後の差分を、公開前に見つける</strong><span class="desc">原稿との一致と、画面幅による表示の崩れを別々に検査する。</span></span></summary>
-<div class="body"><div class="flow"><span>下書き入稿</span>→<span>5画面幅で検査</span>→<span>人が差分を確認</span></div>
-<h3>課題</h3><p>入稿の成功通知だけでは、見出しの欠落や画像の取り違え、スマートフォンでの表のはみ出しを発見できません。自動修正には、編集者の変更を上書きするリスクもあります。</p><h3>設計で重視したこと</h3><p>自動化の範囲を新規下書きと検査に区切りました。原稿との差分とプレビュー画像を報告書にまとめ、既存の下書きは担当者が最新版を照合してから修正します。公開判断も担当者に残しました。</p><h3>到達点</h3><p>合成原稿でWordPressへの下書き入稿を検証。5種類の画面幅で表示を検査し、画像36点のバイト一致を確認しました。顧客環境での受入と工数削減の測定は今後の検証項目です。</p><br><small>Python · WordPress REST API · Playwright</small></div></details>
-<details id="editorial"><summary><svg viewBox="0 0 170 100" aria-hidden="true" fill="none" stroke="#8cc7fe" stroke-width="1"><path d="M32 32l53 -24 53 24 -53 24Z"/><path d="M32 41l53 -24 53 24 -53 24Z"/><path d="M32 50l53 -24 53 24 -53 24Z"/><path d="M32 59l53 -24 53 24 -53 24Z"/><path d="M32 68l53 -24 53 24 -53 24Z"/></svg><span><span class="mono">04 / WORKFLOW</span><strong>編集者の判断を、次の記事制作に引き継ぐ</strong><span class="desc">企画、執筆、校閲のどこで人が判断するかを設計する。</span></span></summary>
-<div class="body"><div class="flow"><span>企画と根拠</span>→<span>執筆と校閲</span>→<span>承認と振り返り</span></div>
-<h3>課題</h3><p>完成原稿だけを保存すると、なぜその主張を残したのか、どの表現を編集者が差し戻したのかが次の担当者に伝わりません。</p><h3>設計で重視したこと</h3><p>制作工程を役割別に分け、各工程が受け取る情報と引き渡す成果物を定義しました。例えば、根拠の不足であれば調査工程に戻し、読みづらさであれば編集工程で直します。個別の修正を共通ルールにするかは人が判断します。</p><h3>到達点</h3><p>工程全体を統括する1件と個別工程35件のスキル定義を含む設計案に整理しました。運用による品質向上は、実際の編集記録を使って検証する段階です。</p><br><small>Human-in-the-loop · Editorial workflow</small></div></details>
+<section id="evidence"><small>PUBLIC RECORD</small><div class="bar"><h2>社外での報告実績</h2></div>
+<div class="proof">
+<article><small>WORDPRESS　 /　 PATCHSTACK</small><h3>セキュリティ上の問題を報告</h3><p>WordPressの拡張機能に関する問題を、開発元への連絡を仲介するPatchstackに報告しています。公開プロフィール上の報告数は<strong>92件</strong>です。</p><p class="note">2026年12月24日時点の報告数。修正完了件数とは異なります。</p><a href="https://patchstack.com/database/researchers/89136976-752f-4239-881c-f3a85a63261d">Patchstackの報告実績を見る ↗</a></article>
+<article><small>ANTHROPIC　 /　 CLAUDE CODE</small><h3>AIが誤った情報を受け取る現象を検証</h3><p>遠隔操作中、AIに渡る作業結果に同じ行が繰り返し現れ、誤った判断につながる現象を確認。元の記録と転送時の記録を比較し、再現条件と追加検証の結果を開発元に報告しました。</p><p class="note">公開の不具合報告 #68434。開発元での修正は未確認です。</p><a href="https://github.com/anthropics/claude-code/issues/68434">GitHubで報告と検証記録を読む ↗</a></article>
 </div></section>
+<section id="cases"><small>SELECTED WORK</small><div class="bar"><h2>開発での判断と検証</h2><span class="mono">01 — 04</span></div>
+<div id="work"><details id="publishing"><summary><svg viewBox="0 0 170 100" aria-hidden="true" fill="none" stroke="#edbb86" stroke-width="1"><rect x="22" y="16" width="126" height="68"/><rect x="32" y="22" width="106" height="62"/><rect x="44" y="28" width="82" height="56"/><rect x="56" y="34" width="58" height="50"/><rect x="69" y="40" width="32" height="44"/></svg><span><span class="mono">01　品質管理　／　合成データで検証</span><strong>記事の入稿は自動化し、公開は人が決める</strong><span class="desc">編集者の修正を上書きしないよう、自動化の範囲を下書きと検査に限定。</span></span></summary><div class="body"><div class="flow"><span>下書きを作成</span>→<span>原稿と比較</span>→<span>人が公開判断</span></div><h3>現場の課題</h3><p>記事をサイトに送信できても、見出しが抜けたり、スマートフォンで表が画面からはみ出したりすることがあります。さらに、機械が修正を上書きすると、編集中の変更が失われます。</p><h3>私の判断</h3><p>WordPressに新しく下書きを作成し、原稿との差分と表示画像を一つの報告書にまとめる仕組みを設計しました。既存の下書きは自動で書き換えず、担当者が最新版を見て修正します。</p><h3>到達点</h3><p>テスト用原稿を入稿し、5種類の画面幅で表示を検査しました。画像36点は元のファイルと完全に一致。顧客環境での使いやすさと、実際に何分短縮できるかは今後の確認事項です。</p><br><small>Python · WordPress REST API · Playwright</small></div></details>
+<details id="retrieval"><summary><svg viewBox="0 0 170 100" aria-hidden="true" fill="none" stroke="#80ebce" stroke-width="1"><ellipse cx="57" cy="50" rx="29" ry="35"/><ellipse cx="64" cy="50" rx="29" ry="35"/><ellipse cx="71" cy="50" rx="29" ry="35"/><ellipse cx="78" cy="50" rx="29" ry="35"/><ellipse cx="85" cy="50" rx="29" ry="35"/><ellipse cx="92" cy="50" rx="29" ry="35"/><ellipse cx="99" cy="50" rx="29" ry="35"/><ellipse cx="106" cy="50" rx="29" ry="35"/><ellipse cx="113" cy="50" rx="29" ry="35"/></svg><span><span class="mono">02　情報管理　／　設計</span><strong>社内資料のどこまでを、公開記事に使ってよいか</strong><span class="desc">社内の質問に答えるときと、社外向けに執筆するときで、AIが読める資料を分ける。</span></span></summary><div class="body"><div class="flow"><span>利用目的を確認</span>→<span>資料を限定</span>→<span>AIが下書き</span></div><h3>現場の課題</h3><p>営業向けに共有した資料には、取引先との取り決めなど、社外に出せない内容が含まれることがあります。完成後に編集者がすべて見つける前提では、確認に負担がかかります。</p><h3>私の判断</h3><p>企業ごとに資料を分けた上で、検索を始める前に利用目的を確認する設計にしました。公開記事を作る場合は、公開利用が認められた資料だけを候補にします。</p><h3>到達点</h3><p>社内の質問対応と記事作成のそれぞれで、どの資料を検索対象にできるかを仕様にしました。資料を絞りすぎて必要な情報まで落ちていないかも評価の対象にしました。</p><br><small>PostgreSQL · pgvector · RRF</small></div></details>
+<details id="evaluation"><summary><svg viewBox="0 0 170 100" aria-hidden="true" fill="none" stroke="#b2afff" stroke-width="3"><path d="M25 80v-12"/><path d="M33 80v-19"/><path d="M41 80v-9"/><path d="M49 80v-30"/><path d="M57 80v-25"/><path d="M65 80v-44"/><path d="M73 80v-39"/><path d="M81 80v-31"/><path d="M89 80v-49"/><path d="M97 80v-63"/><path d="M105 80v-45"/><path d="M113 80v-38"/><path d="M121 80v-49"/><path d="M129 80v-53"/><path d="M137 80v-69"/><path d="M145 80v-55"/></svg><span><span class="mono">03　投資判断　／　評価基盤を実装</span><strong>AIの回答が間違うとき、先に何を直すか</strong><span class="desc">高価なAIに切り替える前に、回答に必要な資料が届いているかを検証。</span></span></summary><div class="body"><div class="flow"><span>質問を固定</span>→<span>根拠を追跡</span>→<span>改善先を判断</span></div><h3>現場の課題</h3><p>例えば、旧料金で回答した原因が、最新の料金表を見つけられなかったことなら、文章を書くAIだけを替えても問題が残ります。</p><h3>私の判断</h3><p>同じ質問を繰り返し使い、正しい資料が検索結果に入ったか、何番目に出たかを測れるようにしました。必要な資料が上位にあれば、次はAIへの指示や文章の作り方を調べます。</p><h3>到達点</h3><p>検索の設定を変えたときに、資料の見つけやすさ、待ち時間、費用を比較できる評価基盤を実装しました。料金表の例は判断方法を示すためのものです。</p><br><small>Python · Recall@k · nDCG · MRR · p95</small></div></details>
+<details id="editorial"><summary><svg viewBox="0 0 170 100" aria-hidden="true" fill="none" stroke="#8cc7fe" stroke-width="1"><path d="M32 32l53 -24 53 24 -53 24Z"/><path d="M32 41l53 -24 53 24 -53 24Z"/><path d="M32 50l53 -24 53 24 -53 24Z"/><path d="M32 59l53 -24 53 24 -53 24Z"/><path d="M32 68l53 -24 53 24 -53 24Z"/></svg><span><span class="mono">04　業務設計　／　設計案</span><strong>ベテラン編集者の判断を、次の担当者に残す</strong><span class="desc">修正の理由に応じて、誰がどの工程からやり直すかを明文化。</span></span></summary><div class="body"><div class="flow"><span>企画・調査</span>→<span>執筆・確認</span>→<span>判断を記録</span></div><h3>現場の課題</h3><p>完成原稿だけを引き継いでも、なぜその表現を削ったかは伝わりません。同じ指摘が繰り返されると、判断できる人に確認が集中します。</p><h3>私の判断</h3><p>根拠の不足は調査に戻し、読みにくい表現は編集で直す。こうした判断を工程ごとに整理し、次の担当者に渡す情報を決めました。一度の修正を全記事のルールにするかは人が判断します。</p><h3>到達点</h3><p>全体の進行管理と35の個別作業について、担当範囲と引き渡す成果物を設計案にまとめました。手戻りの減少は今後、実際の編集記録で確かめます。</p><br><small>Human-in-the-loop · Editorial workflow</small></div></details></div></section>
 <section id="about" class="bio"><div><small>PROFILE</small><h2>経歴と専門領域</h2></div><div>
-<p>東京大学工学部電子情報工学科を卒業し、同大学院で修士課程を修了。大学院では無線センサネットワークの物理層解析と、農業や橋梁の維持管理への応用を研究しました。博士課程は中途退学。その後、大手総合電機メーカーで政府の大規模データベース移行の初期設計に携わりました。</p>
-<p>現在はPYXISのCTOとして、法人向けの生成AIプロダクトを開発しています。技術選定、検索品質の評価、編集者とAIの役割分担を担当しています。</p>
-<p>外部CTO・技術顧問としてのご相談は、ご覧の募集媒体を通じてご連絡ください。</p>
-</div></section></main>
+<p>Webマーケティング会社PYXISのCTOとして、企業の資料を使って記事を作成するAIサービスの開発を率いています。経営陣や編集者と相談しながら、技術選定、品質の評価、日々の業務への組み込みを担当しています。</p>
+<p>東京大学工学部電子情報工学科卒業、同大学院修士課程修了。無線通信を研究し、農業や橋梁の維持管理への応用に取り組みました。博士課程を中途退学後、大手総合電機メーカーで政府の大規模データベース移行の初期設計に携わりました。</p>
+<h3>外部CTO・技術顧問のご相談</h3><p>「開発会社の提案をどう評価するか」「試作したAIを現場に導入してよいか」といった段階からご相談いただけます。募集媒体のメッセージから、いま判断に迷っている点をお知らせください。</p></div></section></main>
 <footer><a href="https://github.com/YukouTashiro">GitHub ↗</a><a href="#top">ページ上部へ ↑</a></footer></div>
 <script>
 const canvas=document.querySelector('canvas'),ctx=canvas.getContext('2d');
